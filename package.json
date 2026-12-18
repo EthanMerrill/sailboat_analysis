@@ -19,5 +19,12 @@
   "devDependencies": {
     "eslint": "8.13.0",
     "eslint-config-next": "12.1.5"
+  },
+  "overrides": {
+    "postcss": "8.5.23",
+    "picomatch": "2.3.2",
+    "braces": "3.0.3",
+    "es5-ext": "0.10.64",
+    "semver-regex": "4.0.5"
   }
 }
